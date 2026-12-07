@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+events.json
+events.jsonl
+notes/
+.env
+.DS_Store
